@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!--    <color name="colorMain">#0961FA</color>-->
+    <color name="colorMain">#896FFF</color>
+    <color name="colorMainVariant">#3700B3</color>
+
+    <color name="chip">#ECECEC</color>
+    <color name="bottom_primary">#858585</color>
+    <color name="bottom_secondary">#2196F3</color>
+
+    <color name="pending_color">#FF9800</color>
+    <color name="approved_color">#4CAF50</color>
+    <color name="rejected_color">#F44336</color>
+
+    <color name="grey_sub">#6E6E6E</color>
+
+
+    <color name="primaryColor">#1E88E5</color> <!-- Primary Blue -->
+    <color name="primaryDarkColor">#1565C0</color> <!-- Darker Blue -->
+    <color name="accentColor">#FFC107</color> <!-- Accent Yellow -->
+    <color name="gray">#9E9E9E</color>
+    <color name="red">#F44336</color>
+
+    <color name="card_purple">#7429ff</color>
+    <color name="card_teal">#f5515f</color>
+    <color name="card_amber">#60AFED</color>
+    <color name="card_pink">#EC407A</color>
+
+    <!-- Calender day adapter   -->
+    <color name="light_blue">#6EE8FF</color>
+    <color name="light_green">#8ED99B</color>
+    <color name="light_red">#FFB2AB</color>
+
+    <!-- Semantic light mode overrides -->
+    <color name="backgroundPrimary">#FFFFFF</color>
+    <color name="cardBackground">#F5F5F5</color>
+    <color name="textPrimary">#000000</color>
+    <color name="textSecondary">#6E6E6E</color>
+
+    <!-- curve bg -->
+    <color name="colorBackgroundCurve">#FFFFFF</color>
+
+    <color name="linkColor">#2898FE</color> <!-- For Resend OTP text -->
+    <color name="hintColor">#42000000</color> <!-- Approx. 26% black -->
+    <color name="cardBackgroundTransparent">#CCFFFFFF</color>
+
+
+</resources>

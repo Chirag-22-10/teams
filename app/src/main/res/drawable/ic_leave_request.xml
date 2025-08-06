@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#000000">
+
+    <!-- Example path for a simple "leave" icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,2L6,6v12l6,4 6-4V6l-6-4zM12,20l-4-2V8l4-2 4,2v10l-4,2z" />
+</vector>

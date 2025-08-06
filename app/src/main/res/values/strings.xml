@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Teams</string>
+    <string name="week_range">%1$s - %2$s</string>
+</resources>

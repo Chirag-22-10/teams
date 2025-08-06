@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1024dp"
+    android:height="1024dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+
+    <!-- Cake base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M200,700h624v160c0,35.3 -28.7,64 -64,64H264c-35.3,0 -64,-28.7 -64,-64V700z" />
+
+    <!-- Top layer -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M232,620h560c17.7,0 32,14.3 32,32v48H200v-48c0,-17.7 14.3,-32 32,-32z" />
+
+    <!-- Dripping icing -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M240,620c0,0 20,40 56,8s48,32 84,0 48,24 84,0 52,26 84,0 48,24 84,0 48,40 56,8" />
+
+    <!-- Candle 1 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M300,540h32v80h-32z" />
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M316,520c0,-8.8 -7.2,-16 -16,-16s-16,7.2 -16,16 16,32 16,32 16,-23.2 16,-32z" />
+
+    <!-- Candle 2 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M496,540h32v80h-32z" />
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M512,520c0,-8.8 -7.2,-16 -16,-16s-16,7.2 -16,16 16,32 16,32 16,-23.2 16,-32z" />
+
+    <!-- Candle 3 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M692,540h32v80h-32z" />
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M708,520c0,-8.8 -7.2,-16 -16,-16s-16,7.2 -16,16 16,32 16,32 16,-23.2 16,-32z" />
+</vector>
